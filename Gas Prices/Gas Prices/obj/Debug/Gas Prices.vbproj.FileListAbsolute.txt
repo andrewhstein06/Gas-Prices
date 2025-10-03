@@ -1,0 +1,12 @@
+G:\Gas Prices\Gas Prices\bin\Debug\Gas Prices.exe.config
+G:\Gas Prices\Gas Prices\bin\Debug\Gas Prices.exe
+G:\Gas Prices\Gas Prices\bin\Debug\Gas Prices.pdb
+G:\Gas Prices\Gas Prices\bin\Debug\Gas Prices.xml
+G:\Gas Prices\Gas Prices\obj\Debug\Gas Prices.vbprojAssemblyReference.cache
+G:\Gas Prices\Gas Prices\obj\Debug\Gas_Prices.frm.resources
+G:\Gas Prices\Gas Prices\obj\Debug\Gas_Prices.Resources.resources
+G:\Gas Prices\Gas Prices\obj\Debug\Gas Prices.vbproj.GenerateResource.cache
+G:\Gas Prices\Gas Prices\obj\Debug\Gas Prices.vbproj.CoreCompileInputs.cache
+G:\Gas Prices\Gas Prices\obj\Debug\Gas Prices.exe
+G:\Gas Prices\Gas Prices\obj\Debug\Gas Prices.xml
+G:\Gas Prices\Gas Prices\obj\Debug\Gas Prices.pdb
